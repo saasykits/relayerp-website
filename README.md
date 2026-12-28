@@ -1,7 +1,8 @@
 # Relay ERP website
 
-The marketing site for [relayerp.app](https://relayerp.app): the landing page, the cookie policy,
-the privacy policy and the terms of service.
+The marketing site for [relayerp.app](https://relayerp.app): the landing page, the pricing page,
+the cookie policy, the privacy policy, the terms of service and
+the refund policy.
 
 This repository is public so it can be deployed, but it is **not open source**. Copying,
 reusing or redeploying it is not allowed. See [LICENSE](LICENSE).
@@ -11,9 +12,11 @@ reusing or redeploying it is not allowed. See [LICENSE](LICENSE).
 | Path                 | Page or purpose                                                   |
 | -------------------- | ----------------------------------------------------------------- |
 | `index.html`         | Landing page                                                      |
+| `pricing/index.html` | Pricing page (`/pricing/`)                                        |
 | `cookies/index.html` | Cookie policy (`/cookies/`)                                       |
 | `privacy/index.html` | Privacy policy (`/privacy/`)                                      |
 | `terms/index.html`   | Terms of service (`/terms/`)                                      |
+| `refunds/index.html` | Refund policy (`/refunds/`)                                       |
 | `assets/site.js`     | Cookie consent, cookie settings and the question switcher         |
 | `assets/config.js`   | Google Analytics measurement ID and Meta Pixel ID (empty = off)   |
 | `logo.svg`           | Favicon and logo                                                  |
@@ -22,8 +25,8 @@ It is a static site with no build step and no dependencies.
 
 ## Deploy
 
-Any static host works. Serve the repository root as the site root so `/cookies/`,
-`/privacy/` and `/terms/` resolve to their `index.html`.
+Any static host works. Serve the repository root as the site root so `/pricing/`,
+`/cookies/`, `/privacy/`, `/terms/` and `/refunds/` resolve to their `index.html`.
 
 - **Vercel / Netlify / Cloudflare Pages:** import the repository, set no build command and use
   the repository root as the output directory.
